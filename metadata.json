@@ -1,0 +1,6 @@
+
+{
+  "name": "E-Lab: Cuaderno de Laboratorio Virtual",
+  "description": "Un cuaderno de laboratorio electrónico completo con almacenamiento en Google Sheets, soporte para estructuras químicas y componentes modulares.",
+  "requestFramePermissions": []
+}
